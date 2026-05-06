@@ -1,0 +1,14 @@
+This is the flat Vercel fix.
+
+Your GitHub repo root must contain these files directly:
+
+index.html
+package.json
+vite.config.js
+main.jsx
+App.jsx
+styles.css
+
+Do not upload only the ZIP file to GitHub.
+Do not put these files inside another nested folder.
+Extract the ZIP, then upload the extracted files.
